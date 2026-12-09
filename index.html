@@ -217,7 +217,7 @@ nav{
 ======================================== */
 
 .hero{
-    min-height:max(calc(92vh - 70px),580px);
+    min-height:max(calc(92vh - 70px),680px);
 
     position:relative;
 
@@ -236,10 +236,10 @@ nav{
     position:absolute;
 
     width:350px;
-    height:470px;
+    height:460px;
 
     left:50%;
-    top:54%;
+    top:52%;
 
     transform:translate(-50%,-50%);
 
@@ -312,7 +312,7 @@ nav{
 
     z-index:5;
 
-    transform:translateY(52px);
+    transform:translateY(40px);
 
     text-align:center;
 
@@ -512,12 +512,20 @@ nav{
 .stats{
     position:absolute;
 
-    top:90px;
+    top:84px;
     right:40px;
 
     z-index:10;
 
     text-align:right;
+}
+
+.stats br{
+    display:none;
+}
+
+.stats .number:nth-of-type(2){
+    margin-top:26px;
 }
 
 .number{
@@ -544,6 +552,8 @@ nav{
     text-transform:uppercase;
 
     letter-spacing:1px;
+
+    margin-top:6px;
 }
 
 /* ========================================
@@ -763,10 +773,12 @@ nav{
 .coordinates{
     position:absolute;
 
-    left:10%;
-    top:42%;
+    left:6%;
+    top:44%;
 
-    z-index:10;
+    z-index:1;
+
+    pointer-events:none;
 
     color:#444;
 
@@ -782,10 +794,14 @@ nav{
 .year{
     position:absolute;
 
-    right:12%;
-    top:45%;
+    left:calc(50% + 230px);
+    top:36%;
 
-    z-index:10;
+    z-index:1;
+
+    pointer-events:none;
+
+    opacity:.55;
 
     color:#3b3b3b;
 
@@ -801,7 +817,7 @@ nav{
 .scroll{
     position:absolute;
 
-    bottom:22px;
+    bottom:14px;
     left:50%;
 
     transform:translateX(-50%);
@@ -1544,13 +1560,27 @@ body.rtl .stats{
 }
 
 body.rtl .coordinates{
-    right:10%;
+    right:6%;
     left:auto;
 }
 
 body.rtl .year{
-    right:auto;
-    left:12%;
+    right:calc(50% + 230px);
+    left:auto;
+}
+
+/* Arabic letters must stay joined — drop Latin letter-spacing in RTL. */
+body.rtl .nav-links a,
+body.rtl .intro-label,
+body.rtl .small-title,
+body.rtl .stats p,
+body.rtl .availability,
+body.rtl .scroll{
+    letter-spacing:0;
+}
+
+body.rtl .nav-links a{
+    font-size:11px;
 }
 
 body.rtl .section-description,
@@ -1661,8 +1691,27 @@ footer span{
     }
 
     .stats{
-        top:54px;
+        top:64px;
         right:26px;
+    }
+
+    .year{
+        left:calc(50% + 200px);
+        top:34%;
+    }
+
+    body.rtl .year{
+        right:calc(50% + 200px);
+        left:auto;
+    }
+
+    .coordinates{
+        left:5%;
+    }
+
+    body.rtl .coordinates{
+        right:5%;
+        left:auto;
     }
 
     .contact-card{
@@ -1732,24 +1781,24 @@ footer span{
     }
 
     .hero{
-        min-height:880px;
+        min-height:940px;
     }
 
     .portrait{
         width:min(250px,66vw);
         height:min(390px,103vw);
-        top:39%;
+        top:44%;
     }
 
     .name{
         font-size:clamp(52px,15vw,58px);
         letter-spacing:-5px;
-        transform:translateY(-75px);
+        transform:translateY(-70px);
     }
 
     .intro{
         left:22px;
-        top:20px;
+        top:16px;
         width:min(220px,calc(100% - 44px));
     }
 
@@ -1778,7 +1827,7 @@ footer span{
     }
 
     .stats{
-        top:86px;
+        top:120px;
         right:20px;
         left:20px;
 
@@ -1812,15 +1861,19 @@ footer span{
         grid-row:1;
     }
 
+    .stats .number:nth-of-type(2){
+        margin-top:0;
+    }
+
     .stats p{
         grid-row:2;
     }
 
     .left-info{
         left:20px;
-        top:calc(39% + min(195px,51.5vw) + 24px);
+        top:calc(44% + min(195px,51.5vw) + 26px);
         bottom:auto;
-        width:min(210px,56vw);
+        width:min(164px,43vw);
     }
 
     .left-info p{
@@ -1840,9 +1893,9 @@ footer span{
 
     .contact-card{
         right:15px;
-        top:calc(39% + min(195px,51.5vw) + 104px);
+        top:calc(44% + min(195px,51.5vw) + 26px);
         bottom:auto;
-        width:min(190px,48vw);
+        width:min(160px,41vw);
         padding:13px;
     }
 
@@ -1873,7 +1926,7 @@ footer span{
     }
 
     .scroll{
-        top:calc(39% + min(195px,51.5vw) + 275px);
+        top:calc(44% + min(195px,51.5vw) + 275px);
         bottom:auto;
         font-size:6px;
         letter-spacing:1.5px;
