@@ -8,7 +8,7 @@
 
 ## المميزات
 
-- قسم «أعمال مختارة» بيعرض مشاريع حقيقية بصفحات منفصلة لكل مشروع، منها: Nexlova، وNourBot (وكيل دعم عملاء بالذكاء الاصطناعي)، وآدم (وكيل صوتي)، و«ساعتي» (أداة تسعير)، وMentora، وXA FIT.
+- قسم «أعمال مختارة» بيعرض مشاريع حقيقية بصفحات منفصلة لكل مشروع، منها: Nexlova، وNourBot (وكيل دعم عملاء بالذكاء الاصطناعي)، وآدم (وكيل صوتي)، و«ساعتي» (أداة تسعير)، وGetUp، وXA FIT.
 - قسم للمشاريع المستقبلية اللي لسه في مراحل الاستكشاف أو التطوير، مع توضيح حالة كل مشروع (بحث / فكرة / قيد التطوير).
 - أقسام تعريفية: نبذة عن أحمد وطريقة شغله، مهاراته الشخصية والتقنية، ودعوة واضحة للتواصل وبدء مشروع.
 - تبديل لغة بين العربية والإنجليزية والألمانية في الواجهة وصفحات المشاريع.
@@ -30,7 +30,7 @@ Instead of work being scattered across separate accounts and links, the site bri
 
 ## Features
 
-- A "Selected Work" section showcasing real projects, each with its own page, including: Nexlova, NourBot (an AI customer-support agent), Adam (a voice agent), Sa3ty (a pricing tool), Mentora, and XA FIT.
+- A "Selected Work" section showcasing real projects, each with its own page, including: Nexlova, NourBot (an AI customer-support agent), Adam (a voice agent), Sa3ty (a pricing tool), GetUp, and XA FIT.
 - A future-projects section for ideas still in exploration or development, with each project's status shown (research / concept / in development).
 - Introductory sections: an about section covering Ahmed and how he works, his personal and technical skills, and a clear call to get in touch and start a project.
 - Language switching between Arabic, English and German in the interface and project pages.
